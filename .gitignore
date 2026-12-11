@@ -1,0 +1,61 @@
+# ===== Java / Maven =====
+# Saída de compilação do Maven
+target/
+# Arquivos compilados e pacotes gerados
+*.class
+*.jar
+*.war
+*.ear
+# Logs de erro da JVM
+hs_err_pid*
+replay_pid*
+# Arquivos temporários do Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+dependency-reduced-pom.xml
+# Wrapper do Maven: mantém o .jar do wrapper versionado
+!.mvn/wrapper/maven-wrapper.jar
+
+# ===== IntelliJ IDEA =====
+# Configurações locais da IDE (cada pessoa tem as suas)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ===== VS Code (caso alguém use) =====
+.vscode/
+
+# ===== Node / frontend =====
+node_modules/
+dist/
+npm-debug.log*
+.vite/
+
+# ===== Android / Gradle =====
+.gradle/
+build/
+local.properties
+captures/
+*.apk
+*.aab
+.externalNativeBuild/
+.cxx/
+
+# ===== Variáveis de ambiente e segredos =====
+# Nunca versionar senhas: use .env.example como modelo
+.env
+.env.*
+!.env.example
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== Sistema operacional =====
+.DS_Store
+Thumbs.db
+desktop.ini
