@@ -70,13 +70,18 @@ Antes de pedir revisão:
 - [ ] Os testes passam localmente
 - [ ] A branch está atualizada com a `main`
 
-Depois do merge, apague a branch (no GitHub e localmente):
+O merge é sempre feito com **Squash and merge**: todos os commits da branch viram um único commit na `main`, com o título do PR como mensagem. Por isso o título do PR precisa seguir o Conventional Commits.
+
+O GitHub apaga a branch remota automaticamente após o merge. Para apagar a cópia local:
 
 ```bash
 git switch main
 git pull
-git branch -d feat/9-tarifa-progressiva
+git branch -D feat/9-tarifa-progressiva
+git fetch --prune
 ```
+
+O `-D` (maiúsculo) é necessário porque, após um squash, o Git local não reconhece a branch como mesclada. Use apenas depois de confirmar que o PR foi mesclado. O `--prune` remove as referências locais das branches que o GitHub já apagou.
 
 ## 4. Board do projeto
 
