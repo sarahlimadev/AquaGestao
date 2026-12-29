@@ -1,11 +1,11 @@
-package br.com.aquagestao;
+package br.com.aquagestao.dominio;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class MainTest {
     @Test
-    void retornaNomedoProjeto() {
+    void retornaNomeDoProjeto() {
         assertEquals("AquaGestao", Main.saudacao());
     }
 }

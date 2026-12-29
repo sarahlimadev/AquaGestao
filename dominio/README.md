@@ -44,5 +44,5 @@ O resultado esperado é `BUILD SUCCESS`, sem falhas nos testes.
 
 ```
 mvn compile
-java -cp target/classes br.com.aquagestao.Main
+java -cp target/classes br.com.aquagestao.dominio.Main
 ```
